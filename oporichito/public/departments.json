@@ -1,0 +1,12 @@
+[
+  {"id":"computing","name":"Computing","depts":[{"id":"cse","short":"CSE","name":"Computer Science & Engineering"}]},
+  {"id":"electrical","name":"Electrical & Electronics","depts":[{"id":"eee","short":"EEE","name":"Electrical & Electronic Engineering"},{"id":"ece","short":"ECE","name":"Electronics & Communications Engineering"}]},
+  {"id":"civil","name":"Civil Engineering","depts":[{"id":"ce","short":"Civil","name":"Civil Engineering"}]},
+  {"id":"lifesci","name":"Genetic Engineering & Biotech","depts":[{"id":"geb","short":"GEB","name":"Genetic Engineering & Biotechnology"}]},
+  {"id":"pharmacy","name":"Pharmacy","depts":[{"id":"pharm","short":"Pharmacy","name":"Pharmacy"}]},
+  {"id":"english","name":"English","depts":[{"id":"eng","short":"English","name":"English"}]},
+  {"id":"law","name":"Law","depts":[{"id":"llb","short":"Law","name":"Law"}]},
+  {"id":"social","name":"Social Sciences","depts":[{"id":"sr","short":"Social Relations","name":"Social Relations"},{"id":"soc","short":"Sociology","name":"Sociology"}]},
+  {"id":"info","name":"Information Studies","depts":[{"id":"is","short":"Info Studies","name":"Information Studies"}]},
+  {"id":"other","name":"Other","depts":[{"id":"other","short":"Other","name":"Other / not listed"}]}
+]

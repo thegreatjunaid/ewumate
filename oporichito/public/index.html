@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0a6a66">
+  <title>EWUMATE – anonymous chat for East West University students</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600&family=Tiro+Bangla&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css?v=3.1.0">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="logo" viewBox="0 0 64 64"><path d="M8 8h32a6 6 0 0 1 6 6v17a6 6 0 0 1-6 6H24l-9 8v-8H8a6 6 0 0 1-6-6V14a6 6 0 0 1 6-6Z" fill="#f3b83a" stroke="#0f2f36" stroke-width="3" stroke-linejoin="round"/><path d="M26 24h30a6 6 0 0 1 6 6v15a6 6 0 0 1-6 6h-5v8l-9-8H26a6 6 0 0 1-6-6V30a6 6 0 0 1 6-6Z" fill="#0a6a66" stroke="#0f2f36" stroke-width="3" stroke-linejoin="round"/><circle cx="34" cy="36" r="2.4" fill="#fff"/><circle cx="48" cy="36" r="2.4" fill="#fff"/><path d="M35 42q6 5.5 12 0" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></symbol>
+    <symbol id="ic-pair" viewBox="0 0 64 48"><circle cx="18" cy="31" r="13" fill="#f3b83a" stroke="#0f2f36" stroke-width="2.6"/><circle cx="13.6" cy="29.4" r="1.9" fill="#0f2f36"/><circle cx="22.4" cy="29.4" r="1.9" fill="#0f2f36"/><path d="M12.8 34.6q5.2 6.5 10.4 0" fill="none" stroke="#0f2f36" stroke-width="2.2" stroke-linecap="round"/><circle cx="46" cy="31" r="13" fill="#8fd6cd" stroke="#0f2f36" stroke-width="2.6"/><circle cx="41.6" cy="29.4" r="1.9" fill="#0f2f36"/><circle cx="50.4" cy="29.4" r="1.9" fill="#0f2f36"/><path d="M40.8 34.6q5.2 6.5 10.4 0" fill="none" stroke="#0f2f36" stroke-width="2.2" stroke-linecap="round"/><path d="M30 2h17a4 4 0 0 1 4 4v7a4 4 0 0 1-4 4h-9l-5 4v-4h-3a4 4 0 0 1-4-4V6a4 4 0 0 1 4-4Z" fill="#fff" stroke="#0f2f36" stroke-width="2.2" stroke-linejoin="round"/><circle cx="35" cy="9.5" r="1.5" fill="#0f2f36"/><circle cx="40.5" cy="9.5" r="1.5" fill="#0f2f36"/><circle cx="46" cy="9.5" r="1.5" fill="#0f2f36"/></symbol>
+    <symbol id="ic-group" viewBox="0 0 64 48"><circle cx="13" cy="28" r="10" fill="#f3b83a" stroke="#0f2f36" stroke-width="2.6"/><circle cx="9.6" cy="26.8" r="1.5" fill="#0f2f36"/><circle cx="16.4" cy="26.8" r="1.5" fill="#0f2f36"/><path d="M9.0 30.8q4.0 5.0 8.0 0" fill="none" stroke="#0f2f36" stroke-width="2.2" stroke-linecap="round"/><circle cx="51" cy="28" r="10" fill="#8fd6cd" stroke="#0f2f36" stroke-width="2.6"/><circle cx="47.6" cy="26.8" r="1.5" fill="#0f2f36"/><circle cx="54.4" cy="26.8" r="1.5" fill="#0f2f36"/><path d="M47.0 30.8q4.0 5.0 8.0 0" fill="none" stroke="#0f2f36" stroke-width="2.2" stroke-linecap="round"/><circle cx="32" cy="13" r="10" fill="#f4a08f" stroke="#0f2f36" stroke-width="2.6"/><circle cx="28.6" cy="11.8" r="1.5" fill="#0f2f36"/><circle cx="35.4" cy="11.8" r="1.5" fill="#0f2f36"/><path d="M28.0 15.8q4.0 5.0 8.0 0" fill="none" stroke="#0f2f36" stroke-width="2.2" stroke-linecap="round"/><circle cx="32" cy="34" r="12" fill="#c9b8ec" stroke="#0f2f36" stroke-width="2.6"/><circle cx="27.9" cy="32.6" r="1.8" fill="#0f2f36"/><circle cx="36.1" cy="32.6" r="1.8" fill="#0f2f36"/><path d="M27.2 37.4q4.8 6.0 9.6 0" fill="none" stroke="#0f2f36" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  </svg>
+
+  <main id="home" class="home">
+    <header class="hero">
+      <p class="uni">East West University</p>
+      <svg class="logo" viewBox="0 0 64 64" role="img" aria-label="EWUMATE logo"><use href="#logo"/></svg>
+      <h1>EWUMATE</h1>
+      <p class="tagline" lang="en">Talk anonymously with another EWU student, or join a group of 3 or 4. Text and voice, no signup.</p>
+    </header>
+
+    <section class="panel setup" lang="en" aria-label="Chat settings">
+      <div class="dsel">
+        <span id="deptLabel" class="field">Your department <span class="opt">(optional)</span></span>
+        <button id="deptBtn" class="dbar" type="button" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="deptLabel deptBtn">
+          <span id="deptBtnIcon" class="di sm" aria-hidden="true"></span>
+          <span id="deptBtnText" class="dtext">Choose your department</span>
+          <svg class="chev" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div id="deptMenu" class="dmenu" role="listbox" aria-labelledby="deptLabel" hidden></div>
+      </div>
+
+      <fieldset class="seg">
+        <legend class="sr">Who do you want to talk to?</legend>
+        <label><input type="radio" name="mode" value="pair" checked><span><svg class="mi" viewBox="0 0 64 48" aria-hidden="true"><use href="#ic-pair"/></svg><strong>1-on-1</strong><small>One student</small></span></label>
+        <label><input type="radio" name="mode" value="group"><span><svg class="mi" viewBox="0 0 64 48" aria-hidden="true"><use href="#ic-group"/></svg><strong>Anonymous group</strong><small>3 or 4 students</small></span></label>
+      </fieldset>
+      <fieldset class="seg" id="sizeSeg" hidden>
+        <legend class="sr">Group size</legend>
+        <label><input type="radio" name="gsize" value="3" checked><span><strong>3 people</strong><small>Starts sooner</small></span></label>
+        <label><input type="radio" name="gsize" value="4"><span><strong>4 people</strong><small>Bigger group</small></span></label>
+      </fieldset>
+
+      <div class="you">
+        <span class="you-label">You will appear as</span>
+        <span class="you-name">অপরিচিত</span>
+        <span id="tagChips" class="chips"></span>
+      </div>
+
+      <label class="toggle"><input type="checkbox" id="similarDept" disabled><span class="sw" aria-hidden="true"></span><span id="similarText" class="tx">Only a similar department</span></label>
+
+      <label class="agree">
+        <input type="checkbox" id="agree">
+        <span>I am 18 or older, an EWU student, and I accept the <a href="/terms" target="_blank" rel="noopener">Terms</a> and <a href="/privacy" target="_blank" rel="noopener">Privacy Policy</a>.</span>
+      </label>
+      <button id="start" class="btn big" type="button" disabled>Start chatting</button>
+      <p class="rules">Never share your name, phone, address or student ID. Links and phone numbers are hidden. Department is not verified. Report anyone who is rude.</p>
+    </section>
+
+    <div hidden>
+      <select id="campus"><option value="ewu" selected>EWU</option></select>
+      <input type="checkbox" id="sameCampus" checked>
+      <select id="dept"><option value="">Don't show</option></select>
+    </div>
+  </main>
+
+  <section id="chat" class="chat" hidden aria-label="Chat">
+    <header class="bar">
+      <div class="bar-id">
+        <div class="brandrow"><svg class="logo sm" viewBox="0 0 64 64" aria-hidden="true"><use href="#logo"/></svg><strong class="brand">EWUMATE</strong></div>
+        <div class="status-row"><span id="dot" class="dot" aria-hidden="true"></span><span id="status" class="status" role="status" aria-live="polite">Connecting…</span></div>
+      </div>
+      <div class="actions">
+        <button id="settingsBtn" class="btn ghost" type="button">Change</button>
+        <button id="report" class="btn ghost" type="button" disabled>Report</button>
+        <button id="next" class="btn" type="button">Next</button>
+      </div>
+    </header>
+
+    <div id="roster" class="roster" hidden></div>
+
+    <div class="stage">
+      <div id="log" class="log" aria-live="polite"></div>
+      <div id="waitCard" class="wait" hidden>
+        <div id="waitDots" class="wait-dots" aria-hidden="true"></div>
+        <h2 id="waitTitle">Looking for someone</h2>
+        <p id="waitSub" class="wait-sub"></p>
+        <button id="fallback" class="btn ghost" type="button" hidden>Match with anyone instead</button>
+      </div>
+    </div>
+    <div id="typing" class="typing" hidden></div>
+
+    <div class="composer" id="composer">
+      <label class="sr" for="input">Message</label>
+      <textarea id="input" rows="1" maxlength="500" placeholder="Type a message…" disabled></textarea>
+      <button id="mic" class="btn ghost icon" type="button" aria-label="Record a voice message" title="Voice message" disabled>
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 15a3.5 3.5 0 0 0 3.5-3.5v-6a3.5 3.5 0 0 0-7 0v6A3.5 3.5 0 0 0 12 15Zm6-3.5a1 1 0 1 0-2 0 4 4 0 0 1-8 0 1 1 0 1 0-2 0 6 6 0 0 0 5 5.92V20H9.5a1 1 0 1 0 0 2h5a1 1 0 1 0 0-2H13v-2.58A6 6 0 0 0 18 11.5Z"/></svg>
+      </button>
+      <button id="send" class="btn icon send" type="button" aria-label="Send" title="Send" disabled>
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3.4 20.4 21 12 3.4 3.6a.8.8 0 0 0-1.1.9L4 10.5l8 1.5-8 1.5-1.7 6a.8.8 0 0 0 1.1.9Z"/></svg>
+      </button>
+    </div>
+    <div class="composer recording" id="recBar" hidden>
+      <span class="rec-dot" aria-hidden="true"></span>
+      <span id="recTime" class="rec-time" role="timer">0:00</span>
+      <span class="rec-hint">Recording…</span>
+      <button id="recCancel" class="btn ghost" type="button">Cancel</button>
+      <button id="recSend" class="btn" type="button">Send</button>
+    </div>
+    <div class="foot"><span id="online"></span></div>
+  </section>
+
+  <div id="picker" class="picker" role="menu" aria-label="React to message" hidden></div>
+
+  <dialog id="reportDlg" class="dlg">
+    <form method="dialog">
+      <h2 id="reportTitle">Report this stranger</h2>
+      <p class="dlg-note">You will leave the chat. Moderators may review the last few messages.</p>
+      <div id="reportWho" hidden>
+        <label class="field" for="reportTarget">Who are you reporting?</label>
+        <select id="reportTarget"></select>
+      </div>
+      <label><input type="radio" name="reason" value="harassment" checked> Abuse or harassment</label>
+      <label><input type="radio" name="reason" value="sexual"> Sexual content</label>
+      <label><input type="radio" name="reason" value="minor"> Seems to be under 18</label>
+      <label><input type="radio" name="reason" value="scam"> Scam or asking for money</label>
+      <label><input type="radio" name="reason" value="spam"> Spam</label>
+      <label><input type="radio" name="reason" value="other"> Something else</label>
+      <div class="dlg-actions">
+        <button class="btn ghost" value="cancel" formnovalidate>Cancel</button>
+        <button class="btn danger" value="ok">Report and leave</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/app.js?v=3.1.0"></script>
+</body>
+</html>
